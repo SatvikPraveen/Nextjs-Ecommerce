@@ -126,6 +126,19 @@
     "postcss-selector-parser": "^7.1.6",
     "@istanbuljs/load-nyc-config": {
       "js-yaml": "^4.1.0"
+    },
+    "@jest/reporters": {
+      "glob": "^14.0.6"
+    },
+    "jest-config": {
+      "glob": "^14.0.6"
+    },
+    "jest-runtime": {
+      "glob": "^14.0.6"
+    },
+    "test-exclude": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.8"
     }
   }
 }
