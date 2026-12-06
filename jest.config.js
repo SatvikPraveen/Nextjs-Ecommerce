@@ -4,6 +4,7 @@ module.exports = {
     {
       displayName: 'unit',
       testEnvironment: 'jsdom',
+      testEnvironmentOptions: { url: 'http://localhost:3000' },
       roots: ['<rootDir>/tests/unit'],
       testMatch: ['**/?(*.)+(spec|test).ts'],
       moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx'],
@@ -72,6 +73,7 @@ module.exports = {
     {
       displayName: 'a11y',
       testEnvironment: 'jsdom',
+      testEnvironmentOptions: { url: 'http://localhost:3000' },
       roots: ['<rootDir>/tests/a11y'],
       testMatch: ['**/?(*.)+(spec|test).tsx'],
       moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx'],

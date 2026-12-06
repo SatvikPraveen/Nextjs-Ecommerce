@@ -80,20 +80,8 @@ process.env.STRIPE_WEBHOOK_SECRET = 'whsec_test_mock';
 
 // Mock window object for browser-specific tests (only in jsdom environment)
 if (typeof window !== 'undefined') {
-  Object.defineProperty(window, 'location', {
-    value: {
-      href: 'http://localhost:3000',
-      origin: 'http://localhost:3000',
-      pathname: '/',
-      search: '',
-      hash: '',
-      assign: jest.fn(),
-      replace: jest.fn(),
-      reload: jest.fn(),
-    },
-    writable: true,
-  });
-
+  // window.location is http://localhost:3000 through testEnvironmentOptions.url in
+  // jest.config.js; jsdom no longer allows the property itself to be redefined.
   Object.defineProperty(window, 'localStorage', {
     value: {
       getItem: jest.fn(),
