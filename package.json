@@ -90,7 +90,7 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "16.5.0",
     "eslint-config-prettier": "^10.1.9",
-    "glob": "^14.0.7",
+    "glob": "^15.0.14",
     "globals": "^17.15.0",
     "jest": "^30.5.2",
     "jest-axe": "^10.0.0",
